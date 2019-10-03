@@ -1,4 +1,6 @@
 E3 Corp members:
 
-FcoCrespo
-HectorCespedes
+# FcoCrespo
+# HectorCespedes
+# sherrarap
+# LuisJimenez24
